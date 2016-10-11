@@ -8,6 +8,9 @@ Business requirements
 
 Application features
 --------------------
+* Booking Appointments
+* Cancelling Appointments
+* User Authorization
 
 Frameworks / Tools
 ------------------
