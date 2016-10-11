@@ -3,6 +3,12 @@ Welcome to the MedicalLabScheduler wiki!
 Idea of the project
 -------------------
 
+Business requirements
+---------------------
+
+Application features
+--------------------
+
 Frameworks / Tools
 ------------------
 1. MS Visual Studio 2015
