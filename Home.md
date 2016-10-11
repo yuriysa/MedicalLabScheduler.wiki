@@ -6,15 +6,15 @@ The system is designed for medical laboratories and gives help to health provide
 
 Business requirements
 ---------------------
+Through medical laboratory tests must be scheduled ahead of time, the system should be able to provide patients to book appointments for certain medical tests along with abilities for rescheduling and cancellation. System should maintain several department.
 
 Application features
 --------------------
-* An online booking page where patients can book appointments with a clinic.
-* An online dashboard where you can manage all appointments booked by patients.
+* A dashboard where patients can book appointments  with a clinic.
+* A dashboard where you can manage all appointments booked by patients.
 * An online calendar where you can see all the upcoming schedules at one place.
-* An online dashboard providing your patient the details of the appointment they booked along with links for rescheduling and cancellation.
+* An online dashboard providing your patient the details of the appointment they booked along with abilities for rescheduling and cancellation.
 * User Authorization
-
 
 Frameworks / Tools
 ------------------
