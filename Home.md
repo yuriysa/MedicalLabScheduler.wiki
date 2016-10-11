@@ -12,7 +12,9 @@ Application features
 * An online booking page where patients can book appointments with a clinic.
 * An online dashboard where you can manage all appointments booked by patients.
 * An online calendar where you can see all the upcoming schedules at one place.
+* An online dashboard providing your patient the details of the appointment they booked along with links for rescheduling and cancellation.
 * User Authorization
+
 
 Frameworks / Tools
 ------------------
