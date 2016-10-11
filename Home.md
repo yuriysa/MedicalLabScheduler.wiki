@@ -2,6 +2,7 @@ Welcome to the MedicalLabScheduler wiki!
 
 Idea of the project
 -------------------
+The system is designed for medical laboratories and gives help to health providers to manage business and take client appointments online. It is an online scheduling application which makes it easy to let patients book their own appointments, so it's no need to maintain a separate system for managing appointments, employees and customers.
 
 Business requirements
 ---------------------
