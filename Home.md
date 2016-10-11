@@ -9,8 +9,9 @@ Business requirements
 
 Application features
 --------------------
-* Booking Appointments
-* Cancelling Appointments
+* An online booking page where patients can book appointments with a clinic.
+* An online dashboard where you can manage all appointments booked by patients.
+* An online calendar where you can see all the upcoming schedules at one place.
 * User Authorization
 
 Frameworks / Tools
