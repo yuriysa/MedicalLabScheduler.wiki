@@ -1,0 +1,1 @@
+![Database diagram](https://github.com/yuriysa/MedicalLabScheduler/blob/develop/MedicalLabScheduler/MedicalLabScheduler.Database/Capture.JPG)
